@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>comenzemos de nuevo </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Pantalla de inicio -->
+    <div id="inicio" class="inicio">
+
+        <h1>❤️ Para la persona que le da el brillo a mis dias. ❤️</h1>
+
+        <p>Cada pagina representa algo para mi y espero tambien para ti</p>
+
+        <button onclick="comenzar()">
+            Comenzemos a reescribir nuestra historia
+        </button>
+
+    </div>
+
+    <!-- Contenido -->
+    <div id="contenido" class="contenedor" style="display:none;">
+
+        <video id="video" controls autoplay>
+            <source src="" type="video/mp4">
+        </video>
+
+        <h2 id="titulo"></h2>
+
+        <p id="texto"></p>
+
+        <div class="botones">
+
+            <button onclick="anterior()">⬅ Anterior</button>
+
+            <button onclick="siguiente()">Siguiente ➡</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
